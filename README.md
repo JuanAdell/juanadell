@@ -1,20 +1,17 @@
-<!-- Cabecera animada -->
+<!-- Banner principal idéntico al de LinkedIn -->
 <div align="center">
-  <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&pause=1000&color=2F81F7&center=true&vCenter=true&width=750&lines=Hola%2C+soy+Juan+Adell+%F0%9F%91%8B;Ingenier%C3%ADa+Inform%C3%A1tica+%7C+Sistemas+%26+Ciberseguridad;Desarrollo+de+Software%2C+Automatizaci%C3%B3n+y+Redes" alt="Typing SVG" />
-  </a>
+  <img src="./banner.png" alt="Juan Adell Banner" width="100%" />
 </div>
 
-<!-- Botones de contacto y LinkedIn -->
+<br/>
+
+<!-- Botones de contacto alineados con la paleta del banner -->
 <div align="center">
   <a href="https://www.linkedin.com/in/juan-adell-085670121/" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-Conectar-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+    <img src="https://img.shields.io/badge/LinkedIn-Conectar-13294B?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
-  <a href="https://github.com/[TU_USUARIO_GITHUB]?tab=repositories" target="_blank">
-    <img src="https://img.shields.io/badge/GitHub-Proyectos-181717?style=for-the-badge&logo=github&logoColor=white" alt="Repositorios" />
-  </a>
-  <a href="mailto:tu-correo@ejemplo.com">
-    <img src="https://img.shields.io/badge/Email-Contacto-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+  <a href="https://github.com/JuanAdell?tab=repositories" target="_blank">
+    <img src="https://img.shields.io/badge/GitHub-Repositorios-6399CD?style=for-the-badge&logo=github&logoColor=white" alt="Repositorios" />
   </a>
 </div>
 
@@ -22,14 +19,14 @@
 
 ### 👨‍💻 Sobre mí
 
-- 🎓 Formación en **Ingeniería Informática** con enfoque en **Sistemas, Redes y Ciberseguridad**.
-- 🛠️ Experiencia en administración de infraestructuras IT, soporte técnico avanzado, gestión de entornos corporativos y automatización.
-- 💻 Desarrollo de aplicaciones orientadas a la resolución de problemas reales, bases de datos locales y telemetría/hardware.
-- 📫 Puedes ver mi trayectoria completa y conectar conmigo en [LinkedIn](https://www.linkedin.com/in/juan-adell-085670121/).
+- 🎓 **Ingeniería Informática** con especialización orientada a **Sistemas, Redes y Ciberseguridad**.
+- 🛠️ Experiencia en administración de infraestructuras IT, soporte técnico avanzado y automatización.
+- 💻 Desarrollo de software con persistencia local, programación concurrente y telemetría/hardware.
+- 📫 Trayectoria completa y contacto profesional en [LinkedIn](https://www.linkedin.com/in/juan-adell-085670121/).
 
 ---
 
-### 🛠️ Stack Tecnológico y Herramientas
+### 🛠️ Stack Tecnológico
 
 **Lenguajes y Desarrollo**
 <p>
@@ -46,19 +43,19 @@
 ### 🚀 Proyectos Destacados
 
 <div align="center">
-  <a href="https://github.com/[TU_USUARIO_GITHUB]/[REPO_PROYECTO_1]">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=[TU_USUARIO_GITHUB]&repo=[REPO_PROYECTO_1]&theme=tokyonight&hide_border=true" alt="Proyecto 1" />
+  <a href="https://github.com/JuanAdell/[REPO_1]">
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=JuanAdell&repo=[REPO_1]&title_color=13294B&icon_color=6399CD&text_color=333333&bg_color=F7F9FC&border_color=E1E4E8" alt="Proyecto 1" />
   </a>
-  <a href="https://github.com/[TU_USUARIO_GITHUB]/[REPO_PROYECTO_2]">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=[TU_USUARIO_GITHUB]&repo=[REPO_PROYECTO_2]&theme=tokyonight&hide_border=true" alt="Proyecto 2" />
+  <a href="https://github.com/JuanAdell/[REPO_2]">
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=JuanAdell&repo=[REPO_2]&title_color=13294B&icon_color=6399CD&text_color=333333&bg_color=F7F9FC&border_color=E1E4E8" alt="Proyecto 2" />
   </a>
 </div>
 
 ---
 
-### 📊 Actividad y Métricas en GitHub
+### 📊 Actividad en GitHub
 
 <div align="center">
-  <img height="165em" src="https://github-readme-stats.vercel.app/api?username=[TU_USUARIO_GITHUB]&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true&hide_border=true" alt="Estadísticas GitHub" />
-  <img height="165em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=[TU_USUARIO_GITHUB]&layout=compact&langs_count=6&theme=tokyonight&hide_border=true" alt="Lenguajes más usados" />
+  <img height="165em" src="https://github-readme-stats.vercel.app/api?username=JuanAdell&show_icons=true&include_all_commits=true&title_color=13294B&icon_color=6399CD&text_color=333333&bg_color=F7F9FC&border_color=E1E4E8" alt="Estadísticas GitHub" />
+  <img height="165em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=JuanAdell&layout=compact&langs_count=6&title_color=13294B&text_color=333333&bg_color=F7F9FC&border_color=E1E4E8" alt="Lenguajes más usados" />
 </div>
