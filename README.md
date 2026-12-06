@@ -7,7 +7,7 @@
 
 <!-- Botones de contacto alineados con la paleta del banner -->
 <div align="center">
-  <a href=("https://www.linkedin.com/in/juan-adell-085670121/)" target="_blank">
+  <a href="https://www.linkedin.com/in/juan-adell-085670121/" target="_blank">
     <img src="https://img.shields.io/badge/LinkedIn-Conectar-13294B?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
   <a href="https://github.com/JuanAdell?tab=repositories" target="_blank">
