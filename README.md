@@ -1,6 +1,7 @@
+
 <!-- Banner principal idéntico al de LinkedIn -->
 <div align="center">
-  <img src="https://github.com/JuanAdell" alt="Juan Adell Banner" width="100%" />
+  <img width="1059" height="350" alt="barned" src="https://github.com/user-attachments/assets/09d4fcee-9de1-45ce-8e6c-3e80a3877d45" />
 </div>
 
 <br/>
