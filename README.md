@@ -19,7 +19,7 @@
 
 ### 👨‍💻 Sobre mí
 
-- 🎓 **Ingeniería Informática** con especialización orientada a **Sistemas, Redes y Ciberseguridad**.
+- 🎓 **Técnico Superior en Informática** con especialización orientada a **Sistemas, Redes y Ciberseguridad**.
 - 🛠️ Experiencia en administración de infraestructuras IT, soporte técnico avanzado y automatización.
 - 💻 Desarrollo de software con persistencia local, programación concurrente y telemetría/hardware.
 - 📫 Trayectoria completa y contacto profesional en [LinkedIn](https://www.linkedin.com/in/juan-adell-085670121/).
