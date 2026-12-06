@@ -1,6 +1,6 @@
 <!-- Banner principal idéntico al de LinkedIn -->
 <div align="center">
-<img width="3712" height="1152" alt="barned2" src="https://github.com/user-attachments/assets/909d3b30-2b38-4b70-befd-de6a30bf0a3c" />4fcfc88fb7ab" />
+<img width="3712" height="1152" alt="barned2" src="https://github.com/user-attachments/assets/909d3b30-2b38-4b70-befd-de6a30bf0a3c" />
 </div>
 
 <br/>
