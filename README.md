@@ -1,6 +1,6 @@
 <!-- Banner principal idéntico al de LinkedIn -->
 <div align="center">
-  <img width="3584" height="1184" alt="barnedNavaja" src="https://github.com/user-attachments/assets/bc307412-e8ad-4f9f-be60-3f0f66c82ee2" />
+  <img width="4128" height="1024" alt="barnedNavajaNegra" src="https://github.com/user-attachments/assets/80ee54d2-0152-4c8d-91d8-8dc0a24e5309" />
 </div>
 
 <br/>
