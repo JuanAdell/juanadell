@@ -15,7 +15,7 @@
 </p>
 
 <p align="center">
-  <b>Sistemas y Ciberseguridad</b> · Desarrollo
+  <b>Ciberseguridad</b> · Desarrollo
 </p>
 
 <p align="center">
