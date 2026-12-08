@@ -5,7 +5,6 @@
 
 <br/>
 
-
 <h1 align="center">Hola, soy Juan Adell 👋</h1>
 
 ## 👨‍💻 Sobre mí
@@ -14,7 +13,7 @@ Profesional del sector IT con experiencia en **administración de sistemas, gest
 
 Desarrollo labores de implantación, configuración, integración y mantenimiento de sistemas y aplicaciones en entornos corporativos, así como de diagnóstico, análisis y resolución de incidencias técnicas.
 
-Mi formación multidisciplinar me permite abordar proyectos tecnológicos desde una perspectiva integral, combinando infraestructura, comunicaciones, seguridad y desarrollo de software.
+Me apasiona la tecnología y su aplicación a proyectos reales, explorando nuevas soluciones que permitan mejorar la seguridad, optimizar procesos y aportar valor a los entornos tecnológicos.
 
 Titulado Superior en **ASIR, DAM y DAW**, actualmente ampliando mi formación académica en el ámbito universitario.
 
@@ -111,8 +110,8 @@ Comprometido con la mejora continua, la innovación tecnológica y el desarrollo
 - 📜 **CFGS Desarrollo de Aplicaciones Multiplataforma (DAM)**
 - 📜 **CFGS Desarrollo de Aplicaciones Web (DAW)**
 <!-- Si tienes certificaciones o perfiles en plataformas, añádelos debajo; si no, borra estas líneas. -->
-- [Certificación, año]
-- [Perfil de TryHackMe / Hack The Box con enlace]
+- Certificaciónes
+- Hack The Box  enlace
 
 ---
 
