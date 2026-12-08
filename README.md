@@ -124,8 +124,3 @@ Comprometido con la mejora continua, la innovación tecnológica y el desarrollo
   <i>La tecnología no consiste únicamente en resolver problemas, sino en anticiparse a ellos.</i>
 </p>
 
----
-
-<p align="center">
-  <i>La tecnología no consiste únicamente en resolver problemas, sino en anticiparse a ellos.</i>
-</p>
