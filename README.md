@@ -7,30 +7,14 @@
 
 <h1 align="center">Hola, soy Juan Adell 👋</h1>
 
-## 👨‍💻 Sobre mí
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./banner-dark.svg"/>
+    <source media="(prefers-color-scheme: light)" srcset="./banner-light.svg"/>
+    <img src="./banner-dark.svg" alt="Juan Adell — Sistemas, Ciberseguridad, Desarrollo e IA" width="100%"/>
+  </picture>
+</p>
 
-Profesional del sector IT con experiencia en **administración de sistemas, gestión de infraestructuras tecnológicas, redes y soporte técnico avanzado**, orientado a la ciberseguridad, el desarrollo de software y la automatización de procesos.
-
-Desarrollo labores de implantación, configuración, integración y mantenimiento de sistemas y aplicaciones en entornos corporativos, así como de diagnóstico, análisis y resolución de incidencias técnicas.
-
-Me apasiona la tecnología y su aplicación a proyectos reales, explorando nuevas soluciones que permitan mejorar la seguridad, optimizar procesos y aportar valor a los entornos tecnológicos.
-
-Titulado Superior en **ASIR, DAM y DAW**, actualmente ampliando mi formación académica en el ámbito universitario.
-
-### 🎯 Áreas de especialización e interés
-
-- 🖥️ Administración de sistemas e infraestructuras IT.
-- ⚙️ Implantación, configuración e integración de soluciones tecnológicas.
-- 🔐 Ciberseguridad ofensiva y defensiva.
-- 🛡️ Seguridad de redes, auditoría y análisis de vulnerabilidades.
-- 💻 Desarrollo de software y arquitectura de aplicaciones.
-- 🔄 Automatización y optimización de procesos IT.
-- 📡 IoT, telemetría y tecnologías emergentes.
-- 🚀 Investigación y desarrollo de proyectos tecnológicos propios.
-
-Comprometido con la mejora continua, la innovación tecnológica y el desarrollo de soluciones eficientes, seguras, fiables y escalables.
-
-📫 Más información sobre mi trayectoria profesional en [LinkedIn](https://www.linkedin.com/in/juan-adell-085670121/).
 <p align="center">
   <b>Sistemas y Ciberseguridad</b> · Desarrollo Android
 </p>
@@ -48,7 +32,26 @@ Comprometido con la mejora continua, la innovación tecnológica y el desarrollo
 
 ## 👨‍💻 Sobre mí
 
+Profesional del sector IT con experiencia en **administración de sistemas, gestión de infraestructuras tecnológicas, redes y soporte técnico avanzado**, orientado a la ciberseguridad, el desarrollo de software y la automatización de procesos.
 
+Desarrollo labores de implantación, configuración, integración y mantenimiento de sistemas y aplicaciones en entornos corporativos, así como de diagnóstico, análisis y resolución de incidencias técnicas.
+
+Me apasiona la tecnología y su aplicación a proyectos reales, explorando nuevas soluciones que permitan mejorar la seguridad, optimizar procesos y aportar valor a los entornos tecnológicos.
+
+Técnico Superior en **ASIR, DAM y DAW**, actualmente ampliando mi formación académica en el ámbito universitario.
+
+### 🎯 Áreas de especialización e interés
+
+- 🖥️ Administración de sistemas e infraestructuras IT.
+- ⚙️ Implantación, configuración e integración de soluciones tecnológicas.
+- 🔐 Ciberseguridad ofensiva y defensiva.
+- 🛡️ Seguridad de redes, auditoría y análisis de vulnerabilidades.
+- 💻 Desarrollo de software y arquitectura de aplicaciones.
+- 🔄 Automatización y optimización de procesos IT.
+- 📡 IoT, telemetría y tecnologías emergentes.
+- 🚀 Investigación y desarrollo de proyectos tecnológicos propios.
+
+Comprometido con la mejora continua, la innovación tecnológica y el desarrollo de soluciones eficientes, seguras, fiables y escalables.
 
 ---
 
@@ -109,9 +112,17 @@ Comprometido con la mejora continua, la innovación tecnológica y el desarrollo
 - 📜 **CFGS Administración de Sistemas Informáticos en Red (ASIR)**
 - 📜 **CFGS Desarrollo de Aplicaciones Multiplataforma (DAM)**
 - 📜 **CFGS Desarrollo de Aplicaciones Web (DAW)**
-<!-- Si tienes certificaciones o perfiles en plataformas, añádelos debajo; si no, borra estas líneas. -->
-- Certificaciónes
-- Hack The Box  enlace
+- 🏅 **[Nombre de la certificación]**, [entidad], [año]
+
+<a href="[URL_PERFIL_HACK_THE_BOX]">
+  <img src="https://img.shields.io/badge/Hack_The_Box-Mi_perfil-9FEF00?style=for-the-badge&logo=hackthebox&logoColor=black"/>
+</a>
+
+---
+
+<p align="center">
+  <i>La tecnología no consiste únicamente en resolver problemas, sino en anticiparse a ellos.</i>
+</p>
 
 ---
 
