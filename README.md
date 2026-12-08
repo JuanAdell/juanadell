@@ -109,11 +109,21 @@ procesamiento de información.
 
 **Tecnologías:** Java, RMI, Jsoup.
 
-## 📊 GitHub Stats
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=TU_USUARIO&show_icons=true&theme=tokyonight&hide_border=true)
+## 🛠️ Stack tecnológico
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=TU_USUARIO&layout=compact&theme=tokyonight&hide_border=true)
+### Lenguajes de programación
+
+[![Languages](https://skillicons.dev/icons?i=java,kotlin,python,bash,html,css)](https://skillicons.dev)
+
+### Sistemas y ciberseguridad
+
+[![Systems](https://skillicons.dev/icons?i=linux,windows,docker,kali,git,github)](https://skillicons.dev)
+
+### Desarrollo y bases de datos
+
+[![Development](https://skillicons.dev/icons?i=androidstudio,idea,vscode,mysql,sqlite,gradle)](https://skillicons.dev)
+
 ---
 
 ## 🎯 Áreas de interés
