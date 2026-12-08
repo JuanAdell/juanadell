@@ -105,14 +105,6 @@ Comprometido con la mejora continua, la innovación tecnológica y el desarrollo
 
 ---
 
-## 🎓 Formación y certificaciones
-
-- 🎓 **[Nombre de la carrera]**, [universidad] *(en curso)*
-- 📜 **CFGS Administración de Sistemas Informáticos en Red (ASIR)**
-- 📜 **CFGS Desarrollo de Aplicaciones Multiplataforma (DAM)**
-- 📜 **CFGS Desarrollo de Aplicaciones Web (DAW)**
-- 🏅 **[Nombre de la certificación]**, [entidad], [año]
-
 <a href="[URL_PERFIL_HACK_THE_BOX]">
   <img src="https://img.shields.io/badge/Hack_The_Box-Mi_perfil-9FEF00?style=for-the-badge&logo=hackthebox&logoColor=black"/>
 </a>
