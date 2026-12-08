@@ -110,6 +110,14 @@ procesamiento de información.
 **Tecnologías:** Java, RMI, Jsoup.
 
 
+## 💻 Lenguajes más utilizados
+
+<p align="center">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=TU_USUARIO&theme=tokyonight"/>
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=TU_USUARIO&theme=tokyonight"/>
+</p>
+
+
 ## 🛠️ Stack tecnológico
 
 ### Lenguajes de programación
