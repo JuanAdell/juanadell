@@ -8,8 +8,32 @@
 
 <h1 align="center">Hola, soy Juan Adell 👋</h1>
 
+## 👨‍💻 Sobre mí
+
+Profesional del sector IT con experiencia en **administración de sistemas, gestión de infraestructuras tecnológicas, redes y soporte técnico avanzado**, orientado a la ciberseguridad, el desarrollo de software y la automatización de procesos.
+
+Desarrollo labores de implantación, configuración, integración y mantenimiento de sistemas y aplicaciones en entornos corporativos, así como de diagnóstico, análisis y resolución de incidencias técnicas.
+
+Mi formación multidisciplinar me permite abordar proyectos tecnológicos desde una perspectiva integral, combinando infraestructura, comunicaciones, seguridad y desarrollo de software.
+
+Titulado Superior en **ASIR, DAM y DAW**, actualmente ampliando mi formación académica en el ámbito universitario.
+
+### 🎯 Áreas de especialización e interés
+
+- 🖥️ Administración de sistemas e infraestructuras IT.
+- ⚙️ Implantación, configuración e integración de soluciones tecnológicas.
+- 🔐 Ciberseguridad ofensiva y defensiva.
+- 🛡️ Seguridad de redes, auditoría y análisis de vulnerabilidades.
+- 💻 Desarrollo de software y arquitectura de aplicaciones.
+- 🔄 Automatización y optimización de procesos IT.
+- 📡 IoT, telemetría y tecnologías emergentes.
+- 🚀 Investigación y desarrollo de proyectos tecnológicos propios.
+
+Comprometido con la mejora continua, la innovación tecnológica y el desarrollo de soluciones eficientes, seguras, fiables y escalables.
+
+📫 Más información sobre mi trayectoria profesional en [LinkedIn](https://www.linkedin.com/in/juan-adell-085670121/).
 <p align="center">
-  <b>Sistemas y Ciberseguridad</b> · Desarrollo Android · IA aplicada
+  <b>Sistemas y Ciberseguridad</b> · Desarrollo Android
 </p>
 
 <p align="center">
@@ -25,18 +49,7 @@
 
 ## 👨‍💻 Sobre mí
 
-Titulado en los **tres ciclos superiores de informática** (ASIR, DAM y DAW) y estudiante de
-**[nombre de la carrera] en [universidad]**. Tengo experiencia en administración de
-infraestructuras IT, soporte técnico avanzado y resolución de incidencias.
 
-Esta formación me permite trabajar en todas las capas: **infraestructura y redes**,
-**aplicaciones** y **web**. Me centro en la **seguridad de sistemas**, tanto ofensiva como
-defensiva, y en crear **herramientas propias** que automatizan el trabajo de IT,
-a menudo apoyándome en IA.
-
-- 🔭 **Ahora mismo:** [p. ej. desarrollando STIC Brain v2]
-- 🌱 **Aprendiendo:** [p. ej. hardening de Active Directory, preparando la eJPT]
-- 🤝 **Busco:** [empleo / prácticas en sistemas o ciberseguridad, colaboraciones…]
 
 ---
 
