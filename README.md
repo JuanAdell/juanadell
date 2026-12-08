@@ -16,7 +16,7 @@
 </p>
 
 <p align="center">
-  <b>Sistemas y Ciberseguridad</b> · Desarrollo Android
+  <b>Sistemas y Ciberseguridad</b> · Desarrollo
 </p>
 
 <p align="center">
